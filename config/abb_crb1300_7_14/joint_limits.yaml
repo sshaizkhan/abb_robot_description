@@ -1,0 +1,38 @@
+# ABB CRB 1300-7/1.4 joint limits (radians, rad/s).
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141593
+    max_position: 3.141593
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_2:
+    has_position_limits: true
+    min_position: -1.658063
+    max_position: 2.705260
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_3:
+    has_position_limits: true
+    min_position: -3.665191
+    max_position: 1.204277
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_4:
+    has_position_limits: true
+    min_position: -4.014257
+    max_position: 4.014257
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_5:
+    has_position_limits: true
+    min_position: -2.268928
+    max_position: 2.268928
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_6:
+    has_position_limits: true
+    min_position: -4.223697
+    max_position: 4.223697
+    has_velocity_limits: true
+    max_velocity: 3.1416
