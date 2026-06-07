@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.8)
-project(abb_robot_description)
+project(abb_robot_descriptions)
 
 find_package(ament_cmake REQUIRED)
 

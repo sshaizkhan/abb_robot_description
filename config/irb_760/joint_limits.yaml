@@ -1,0 +1,26 @@
+# generated from RoboDK .robot (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141593
+    max_position: 3.141593
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_2:
+    has_position_limits: true
+    min_position: -0.733038
+    max_position: 1.483530
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_3:
+    has_position_limits: true
+    min_position: -0.349066
+    max_position: 2.094395
+    has_velocity_limits: true
+    max_velocity: 3.1416
+  joint_4:
+    has_position_limits: true
+    min_position: -5.235988
+    max_position: 5.235988
+    has_velocity_limits: true
+    max_velocity: 3.1416

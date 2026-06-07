@@ -3,9 +3,9 @@
 
 Mirrors ur_description/view_ur.launch.py. Select the model via args:
 
-  ros2 launch abb_robot_description view_robot.launch.py
-  ros2 launch abb_robot_description view_robot.launch.py \
-      description_file:=abb_crb1300_7_14.urdf.xacro prefix:=""
+  ros2 launch abb_robot_descriptions view_robot.launch.py
+  ros2 launch abb_robot_descriptions view_robot.launch.py \
+      description_file:=crb_1300_7_1_4.urdf.xacro prefix:=""
 """
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument
@@ -27,12 +27,12 @@ def generate_launch_description():
     declared_args = [
         DeclareLaunchArgument(
             "description_package",
-            default_value="abb_robot_description",
+            default_value="abb_robot_descriptions",
             description="Package with the robot URDF/xacro files.",
         ),
         DeclareLaunchArgument(
             "description_file",
-            default_value="abb_crb1300_7_14.urdf.xacro",
+            default_value="crb_1300_7_1_4.urdf.xacro",
             description="Top-level xacro file inside <description_package>/urdf.",
         ),
         DeclareLaunchArgument(
